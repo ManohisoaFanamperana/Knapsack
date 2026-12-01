@@ -3,14 +3,17 @@
 **Groupe :** TOKANA 
 **Mention et niveau :**IGGLIA M1
 
-| Membre (NOM, prénom)                     | Compte GitHub       |
+| Membre (NOM, prénom)| Compte GitHub|
+|---|---|
 |ANDRIAMAMPIADANARIVO Manohisoa Fanamperana|@ManohisoaFanamperana|
 
+| | |
+|---|---|
 | **Dépôt** | https://github.com/ManohisoaFanamperana/Knapsack.git |
 | **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui |
 | **Date du dernier commit** | |
 
-Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/hackathon-sac-a-dos) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
+Sujet : [github.com/AndryRAB/algo-m1-knapsack-softmax](https://github.com/AndryRAB/algo-m1-knapsack-softmax.git) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
 
 ---
 
