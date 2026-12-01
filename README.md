@@ -19,7 +19,7 @@ Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/ha
 || |
 |---|---|
 | **Langage et version** | Python 3.10 |
-| **Bibliothèques utilisées** (et pourquoi) | … |
+| **Bibliothèques utilisées** (et pourquoi) | random |
 | **Générateur pseudo-aléatoire** |  |
 | **Graines** |  |
 | **Tentatives par graine et par réglage** |  |
@@ -36,9 +36,9 @@ Format de nos fichiers CSV (une ligne par réglage et par graine) : colonnes et 
 
 | Décision x | Ensemble | Poids emporté Σ wᵢxᵢ | Valeur emportée Σ vᵢxᵢ | Verdict du validateur (et raison) |
 |---|---|---|---|---|
-| (1, 1, 0) | {A, B} | … | … | … |
-| (1, 0, 0) | {A} | … | … | … |
-| (0, 1, 1) | {B, C} | … | … | … |
+| (1, 1, 0) | {A, B} | 7 | 12 | Non, capacité dépassé |
+| (1, 0, 0) | {A} | 4 | 7 | Valide, capacité respecté mais pas valeur max |
+| (0, 1, 1) | {B, C} | 6 | 10 | Valide, capacité respecté et valeur max |
 
 **Prédiction** de la probabilité de succès d'une tentative uniforme, avec le raisonnement :
 
@@ -185,13 +185,13 @@ Quelle stratégie trouve le plus souvent une solution avec un budget fixé, et d
 Cochez une case :
 
 - [ ] Aucun membre du groupe n'a utilisé d'outil d'IA pour ce hackathon.
-- [ ] Un ou plusieurs membres ont utilisé des outils d'IA, détaillés ci-dessous.
+- [X] Un ou plusieurs membres ont utilisé des outils d'IA, détaillés ci-dessous.
 
 ### Outils utilisés
 
 | Membre | Outil (nom, version ou modèle) | Usage (comprendre, concevoir, coder, déboguer, rédiger, traduire…) | Parties concernées (fichiers, fonctions, questions) |
 |---|---|---|---|
-| … | … | … | … |
+| ANDRIAMAMPIADANARIVO Manohisoa Fanamperana | GPT-6 | comprendre, concevoir | fichiers, fonctions |
 
 ### Principales invites (prompts)
 
