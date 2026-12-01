@@ -18,29 +18,17 @@ Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/ha
 
 || |
 |---|---|
-| **Langage et version** | … |
+| **Langage et version** | Python 3.10 |
 | **Bibliothèques utilisées** (et pourquoi) | … |
-| **Générateur pseudo-aléatoire** | … (lequel, comment il est initialisé) |
-| **Graines** | … |
-| **Tentatives par graine et par réglage** | … |
+| **Générateur pseudo-aléatoire** |  |
+| **Graines** |  |
+| **Tentatives par graine et par réglage** |  |
 
 Commandes pour relancer chaque expérience, depuis la racine du dépôt :
 
-```
-…
-```
-
 Organisation du dépôt (un mot par fichier ou dossier) :
 
-```
-…
-```
-
 Format de nos fichiers CSV (une ligne par réglage et par graine) : colonnes et sens de chacune.
-
-…
-
----
 
 ## 1. Partie 1 — valider et construire une tentative uniforme
 
